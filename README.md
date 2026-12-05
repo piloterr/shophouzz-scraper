@@ -301,7 +301,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `tags` | string |  |
 | `image` | object |  |
 | `image.id` | integer |  |
-| `image.alt` | object |  |
+| `image.alt` | null |  |
 | `image.src` | string |  |
 | `image.width` | integer |  |
 | `image.height` | integer |  |
@@ -314,7 +314,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `handle` | string |  |
 | `images[]` | object[] |  |
 | `images[].id` | integer |  |
-| `images[].alt` | object |  |
+| `images[].alt` | null |  |
 | `images[].src` | string |  |
 | `images[].width` | integer |  |
 | `images[].height` | integer |  |
