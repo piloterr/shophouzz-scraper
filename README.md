@@ -14,7 +14,7 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Shophouzz Product API](#shophouzz-product-api) | `/v2/shophouzz/product` | 1 | Retrieve full product details from Shophouzz, including title, price, variants, images, vendor, and structured metadata. |
+| [Shophouzz Product API](#shophouzz-product-api) | `/v2/shophouzz/product` | 100 | Retrieve full product details from Shophouzz, including title, price, variants, images, vendor, and structured metadata. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Retrieve full product details from Shophouzz, including title, price, variants, images, vendor, and structured metadata.
 
-`GET | POST https://api.piloterr.com/v2/shophouzz/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/shophouzz/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -365,7 +365,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/shophouzz/product` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/shophouzz/product` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Shophouzz API return?
 
